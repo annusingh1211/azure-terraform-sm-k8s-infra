@@ -120,17 +120,24 @@ terraform --version
 
 # SSH Key Setup
 
+ssh-keygen -t ed25519 -C "azureuser"
+
 If your SSH key is stored in Windows and you are using WSL:
 
 ```bash
+
 mkdir -p ~/.ssh
 
 cp /mnt/c/Users/dev/.ssh/id_ed25519 ~/.ssh/id_ed25519
 cp /mnt/c/Users/dev/.ssh/id_ed25519.pub ~/.ssh/id_ed25519.pub
 
+# yha apna ptha dena hai apne c drive ka
+
 chmod 700 ~/.ssh
 chmod 600 ~/.ssh/id_ed25519
 chmod 644 ~/.ssh/id_ed25519.pub
+
+
 ```
 
 ---
