@@ -1,0 +1,26 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+crash.*.log
+.terraform.lock.hcl
+
+# Terraform variable files
+*.tfvars.json
+
+# Secrets / credentials
+.env
+.env.*
+*.pem
+*.key
+
+# SSH
+.ssh/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
